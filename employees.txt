@@ -1,0 +1,7 @@
+microservices
+Rabbit mq
+horizontal scaling
+vertical scaling
+monolithic
+kafka
+
